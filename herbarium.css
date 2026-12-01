@@ -159,8 +159,6 @@
 .herbarium-notes { display: grid; grid-template-columns: 2fr 1fr; }
 .herbarium-notes section { padding: 3% 8%; }
 .herbarium-notes section:first-child {
-  background: url('fotos/herbarium/lanas.webp') 86% center / auto 100% no-repeat;
-  background-blend-mode: multiply;
   border-right: 1px solid var(--line);
 }
 .herbarium-notes a:not(.herbarium-button) { display: inline-block; margin-top: .5em; }
@@ -180,7 +178,6 @@
   .herbarium-sold-copy { grid-column: 1 / -1; border: 0; text-align: center; padding: 0; }
   .herbarium-sold .sold-strip img { width: 32%; }
   .herbarium-notes { grid-template-columns: 1fr 1fr; }
-  .herbarium-notes section:first-child { background-image: none; }
 }
 
 /* Carry the cover palette into the existing home-page catalog. */
