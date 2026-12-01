@@ -1,0 +1,212 @@
+.herbarium {
+  --ink: #29321d;
+  --wine: #831c2b;
+  --line: #7660393b;
+  position: relative;
+  isolation: isolate;
+  max-width: 1600px;
+  margin-inline: auto;
+  border: 1px solid #917c54;
+  box-shadow: inset 0 0 28px #84673548, inset 0 0 4px #73532680;
+  background: #f2e7cf url('fotos/herbarium/papel.webp') repeat;
+  color: var(--ink);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+}
+.herbarium a { color: inherit; }
+.herbarium a:focus-visible, .herbarium button:focus-visible {
+  outline: 2px solid var(--wine);
+  outline-offset: 4px;
+}
+.herbarium-header {
+  position: relative;
+  padding: clamp(1.1rem, 2.8vw, 2.6rem) 1rem .65rem;
+  background: none;
+  border: 0;
+}
+.herbarium-header h1 {
+  color: var(--ink);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  font-family: Georgia, serif;
+  font-size: clamp(2.45rem, 4.45vw, 4.65rem);
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+.herbarium-header .tagline {
+  margin-top: .35rem;
+  color: #584d39;
+  font-size: clamp(1rem, 1.7vw, 1.6rem);
+  letter-spacing: 0;
+}
+.herbarium-emblem { width: clamp(2rem, 4.3vw, 4.3rem); display: block; margin: 0 auto; mix-blend-mode: multiply; }
+.herbarium-rose {
+  position: absolute;
+  top: 12%;
+  left: 2%;
+  width: 17%;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(ellipse at center, #000 48%, transparent 77%);
+  pointer-events: none;
+}
+.herbarium-social {
+  position: absolute;
+  top: 24%;
+  right: 6%;
+  display: flex;
+  gap: .75rem;
+}
+.herbarium-social a { display: grid; place-items: center; min-width: 24px; min-height: 28px; text-decoration: none; }
+.herbarium-nav {
+  position: relative;
+  z-index: 11;
+  margin-inline: 17% 5%;
+  gap: .15rem clamp(.55rem, 1.9vw, 2.1rem);
+  padding: .35rem 0 .6rem;
+  background: none;
+  backdrop-filter: none;
+  border: 0;
+  flex-wrap: wrap;
+}
+.herbarium-nav a {
+  padding-block: .25rem;
+  color: var(--ink);
+  letter-spacing: .045em;
+  font: 600 clamp(.75rem, 1.03vw, 1.05rem) Georgia, serif;
+  text-transform: uppercase;
+}
+.herbarium-nav a:hover, .herbarium-notes a:hover { color: var(--wine); }
+.herbarium-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 46% 54%;
+  align-items: center;
+  padding: .55rem 10.5% 2.2% 21.5%;
+  isolation: isolate;
+}
+.herbarium-hero::before, .herbarium-hero::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  background: center / contain no-repeat;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(ellipse, #000 55%, transparent 79%);
+}
+.herbarium-hero::before { inset: 32% auto 0 2%; width: 16%; background-image: url('fotos/herbarium/rosa-baja.webp'); }
+.herbarium-hero::after { inset: 0 0 0 auto; width: 10%; background-image: url('fotos/herbarium/botanica.webp'); }
+.herbarium-copy h2 { font-size: clamp(2.15rem, 4.35vw, 4.6rem); font-weight: 600; line-height: .94; }
+.herbarium-copy p { font-size: clamp(1rem, 1.85vw, 1.85rem); }
+.herbarium-copy .herbarium-handmade { color: var(--wine); font-size: clamp(1.25rem, 2.45vw, 2.5rem); font-style: italic; margin-block: .25em .15em; }
+.herbarium-button {
+  display: inline-block;
+  padding: .55em 1.4em;
+  margin-top: .8em;
+  background: var(--wine);
+  border: 1px solid var(--wine);
+  color: #fff7e7 !important;
+  text-decoration: none;
+  font: 500 clamp(.75rem, .95vw, .95rem) 'Jost', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .045em;
+}
+.herbarium-photo { position: relative; padding: 3.8%; background: #faf4e6; box-shadow: 0 4px 12px #53462e40; }
+.herbarium-photo img { width: 100%; height: auto; display: block; }
+.herbarium-photo::before {
+  content: '';
+  position: absolute;
+  top: 5%;
+  left: -3%;
+  width: 27%;
+  height: 12%;
+  background: #d5bf8ed1;
+  transform: rotate(-34deg);
+}
+.herbarium-explore, .herbarium-sold, .herbarium-notes { border-top: 1px solid var(--line); }
+.herbarium-explore { padding: 1.2% 5% 1.4%; }
+.herbarium-explore h2, .herbarium-sold h2, .herbarium-notes h2 {
+  font: 600 clamp(.9rem, 1.45vw, 1.4rem) Georgia, serif;
+  text-transform: uppercase;
+}
+.herbarium-explore h2 { text-align: center; margin-bottom: 1.7%; }
+.herbarium-categories { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.35%; }
+.herbarium-categories a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  min-width: 0;
+  text-align: center;
+  padding: 6% 3%;
+  text-decoration: none;
+  background: #fff8e63b;
+  border: 1px solid #8767481a;
+  box-shadow: 0 2px 4px #604d2c23;
+}
+.herbarium-categories a:hover { background: #fff8e690; }
+.herbarium-categories img { width: 54%; aspect-ratio: 1; object-fit: contain; mix-blend-mode: multiply; }
+.herbarium-categories strong { font: 600 clamp(.75rem, 1.32vw, 1.25rem) Georgia, serif; text-transform: uppercase; margin-top: .25em; }
+.herbarium-categories span, .herbarium-sold p, .herbarium-notes p { font-size: clamp(.9rem, 1.3vw, 1.3rem); line-height: 1.12; margin-top: .25em; }
+.herbarium-sold { display: grid; grid-template-columns: 18% 5% minmax(0, 1fr) 5%; align-items: center; padding: 1% 5%; }
+.herbarium-sold-copy { padding-left: 12%; border-right: 1px solid var(--line); }
+.herbarium-sold button { cursor: pointer; border: 0; background: none; color: var(--ink); font-size: 2rem; min-height: 44px; }
+.herbarium-sold .sold-viewport { overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
+.herbarium-sold .sold-viewport::-webkit-scrollbar { display: none; }
+.herbarium-sold .sold-strip { gap: 2%; }
+.herbarium-sold .sold-strip img {
+  width: 18.4%; aspect-ratio: 1.05; border-radius: 3px; scroll-snap-align: start;
+  filter: none;
+}
+.herbarium-notes { display: grid; grid-template-columns: 2fr 1fr; }
+.herbarium-notes section { padding: 3% 8%; }
+.herbarium-notes section:first-child {
+  background: url('fotos/herbarium/lanas.webp') 86% center / auto 100% no-repeat;
+  background-blend-mode: multiply;
+  border-right: 1px solid var(--line);
+}
+.herbarium-notes a:not(.herbarium-button) { display: inline-block; margin-top: .5em; }
+.herbarium-notes .herbarium-outline { color: var(--wine) !important; background: transparent; }
+@media (max-width: 700px) {
+  .herbarium-rose { width: 21%; opacity: .75; }
+  .herbarium-social { top: .2rem; right: .4rem; gap: .2rem; }
+  .herbarium-nav { margin: 0 5%; gap: 0 .85rem; }
+  .herbarium-nav a { padding-block: .55rem; }
+  .herbarium-hero { padding: .75rem 7% 1.25rem; gap: .65rem; grid-template-columns: 1fr 1fr; }
+  .herbarium-hero::before, .herbarium-hero::after { opacity: .25; }
+  .herbarium-copy h2 { font-size: clamp(1.65rem, 6vw, 2.65rem); }
+  .herbarium-explore { padding-block: 1rem; }
+  .herbarium-explore h2 { margin-bottom: .75rem; }
+  .herbarium-categories { grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: .45rem; }
+  .herbarium-sold { grid-template-columns: 32px minmax(0, 1fr) 32px; row-gap: .5rem; padding-block: .75rem; }
+  .herbarium-sold-copy { grid-column: 1 / -1; border: 0; text-align: center; padding: 0; }
+  .herbarium-sold .sold-strip img { width: 32%; }
+  .herbarium-notes { grid-template-columns: 1fr 1fr; }
+  .herbarium-notes section:first-child { background-image: none; }
+}
+
+/* Carry the cover palette into the existing home-page catalog. */
+body { background: #eee1c5; color: #29321d; }
+body::before { display: none; }
+main, footer { max-width: 1600px; margin-inline: auto; }
+main { display: flow-root; }
+.section-title h2, .about-title, .wip-label, .contact-band h2, footer .footer-logo {
+  color: #29321d;
+  font-family: Georgia, serif;
+}
+.products { gap: 1rem; padding-inline: 1rem; }
+.product-card, .thumb-strip { background: #f9f0dc; }
+.product-img-wrap { background: #e3d6ba; }
+.product-name, footer, .about p, .contact-band p, .pricing-note { color: #29321d; }
+.product-category, .card-detail-link { color: #4e563b; }
+.product-price, a.product-name:hover, .card-detail-link:hover, .web-offer a, .web-offer a:hover { color: #831c2b; }
+.btn-wa, .contact-btn-wa { background: #e1e5ce; color: #29321d; border-color: #727b58; }
+.btn-ml, .contact-btn-ml { background: #f2e5cf; color: #712030; border-color: #9d6570; }
+.btn-wa:hover, .contact-btn-wa:hover { background: #d1d8b5; border-color: #525b3a; }
+.btn-ml:hover, .contact-btn-ml:hover { background: #e8d5bb; border-color: #79303e; }
+.about, .contact-band { background: #f6ead0; }
+.about::before, .about::after { background: #eee1c5; color: #755826; }
+@media (max-width: 350px) {
+  .products { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

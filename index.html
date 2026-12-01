@@ -6,6 +6,7 @@
   <title>Viruland — Tejidos Únicos e Irrepetibles</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="herbarium.css"/>
 </head>
 <body>
 
@@ -15,35 +16,112 @@
     <img id="lightbox-img" src="" alt="" style="display:none" onclick="event.stopPropagation()"/>
   </div>
 
-  <!-- HEADER -->
-  <header>
-    <div class="logo-deco fade-up">
-      <div class="deco-line"></div>
-      <div class="deco-diamond"></div>
-      <div class="deco-line right"></div>
+  <div class="herbarium">
+    <header class="herbarium-header">
+      <img class="herbarium-rose" src="fotos/herbarium/rosa-alta.webp" alt="" />
+      <div class="herbarium-social">
+        <a href="https://www.instagram.com/v1ruland/" aria-label="Instagram">◎</a>
+        <a href="#contacto" aria-label="Contacto">✉</a>
+        <a href="https://listado.mercadolibre.com.ar/_CustId_15349170" aria-label="Tienda en Mercado Libre">♧</a>
+      </div>
+      <img class="herbarium-emblem" src="fotos/herbarium/sello.webp" alt="" />
+      <h1>Viruland</h1>
+      <p class="tagline">Tejidos únicos e irrepetibles</p>
+    </header>
+
+    <nav class="herbarium-nav" aria-label="Secciones de Viruland">
+      <a href="#cardigans">Cardigans</a>
+      <a href="#gorros">Accesorios</a>
+      <a href="#carteras">Carteras</a>
+      <a href="#alfombras">Alfombras</a>
+      <a href="#epoxi">Epoxi</a>
+      <a href="#vendidas">Ya tienen dueña</a>
+      <a href="#nosotras">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="herbarium-hero" aria-labelledby="herbarium-title">
+      <div class="herbarium-copy">
+        <h2 id="herbarium-title">Una sola<br />en el mundo.</h2>
+        <p class="herbarium-handmade">Tejida a mano.</p>
+        <p>Esperando encontrarte.</p>
+        <a class="herbarium-button" href="#cardigans">Ver colección</a>
+      </div>
+      <figure class="herbarium-photo">
+        <img src="fotos/herbarium/portada.webp" alt="Ilustración de un cardigan de crochet multicolor entre rosas" fetchpriority="high" />
+      </figure>
+    </section>
+
+    <section class="herbarium-explore" aria-labelledby="explore-title">
+      <h2 id="explore-title">Explorá Viruland</h2>
+      <div class="herbarium-categories">
+        <a href="#cardigans">
+          <img src="fotos/herbarium/cardigans.webp" alt="" />
+          <strong>Cardigans</strong>
+          <span>Piezas únicas</span>
+        </a>
+        <a href="#gorros">
+          <img src="fotos/herbarium/accesorios.webp" alt="" />
+          <strong>Accesorios</strong>
+          <span>Gorros, cuellitos y más</span>
+        </a>
+        <a href="#carteras">
+          <img src="fotos/herbarium/carteras.webp" alt="" />
+          <strong>Carteras</strong>
+          <span>Tejidas a mano</span>
+        </a>
+        <a href="#alfombras">
+          <img src="fotos/herbarium/alfombras.webp" alt="" />
+          <strong>Alfombras</strong>
+          <span>Hogar y deco</span>
+        </a>
+        <a href="#epoxi">
+          <img src="fotos/herbarium/epoxi.webp" alt="" />
+          <strong>Epoxi</strong>
+          <span>Resina hecha arte</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="herbarium-sold" id="vendidas" aria-labelledby="sold-title">
+      <div class="herbarium-sold-copy">
+        <h2 id="sold-title">Ya tienen dueña</h2>
+        <p>Piezas que encontraron su hogar.</p>
+      </div>
+      <button type="button" onclick="soldScroll(-1)" aria-label="Ver piezas anteriores">‹</button>
+    <div class="sold-viewport">
+      <div class="sold-strip" id="sold-strip">
+        <img loading="lazy" src="fotos/IMG-20250607-WA0003.jpeg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/IMG-20250630-WA0000.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/IMG-20250704-WA0026.jpeg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/cardigan-amor-1.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/cardigan-amor-2.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20260117_193053.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20250621_163838.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20250621_163844.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20250616_145727.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20230710_141537.jpg" alt="Viruland — pieza vendida"/>
+        <img loading="lazy" src="fotos/20220605_212627.jpg" alt="Viruland — pieza vendida"/>
+      </div>
     </div>
-    <h1 class="fade-up">Viruland</h1>
-    <p class="tagline fade-up">Tejidos únicos e irrepetibles · hechos con amor</p>
-  </header>
+      <button type="button" onclick="soldScroll(1)" aria-label="Ver piezas siguientes">›</button>
+    </section>
 
-  <!-- NAV -->
-  <nav>
-    <a href="#cardigans">Cardigans</a>
-    <a href="#gorros">Gorros / Cuellitos</a>
-    <a href="#carteras">Carteras</a>
-    <a href="#alfombras">Alfombras</a>
-    <a href="#epoxi">Epoxi</a>
-    <a href="#nosotras">Sobre mí</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+    <div class="herbarium-notes">
+      <section>
+        <h2>Hecho a mano</h2>
+        <p>Cada pieza lleva tiempo,<br /> dedicación y mucho amor.</p>
+        <a href="#nosotras">Conocé más sobre mí</a>
+      </section>
+      <section>
+        <h2>Contacto</h2>
+        <p>¿Tenés dudas o querés<br /> tu pieza a medida?</p>
+        <a class="herbarium-button herbarium-outline" href="#contacto">Escribime</a>
+      </section>
+    </div>
+  </div>
 
-  <!-- HERO -->
-  <section class="hero-band" style="background-image:url('fotos/epoxi-letras.jpeg'); background-size:cover; background-position:center; position:relative; min-height:340px; display:flex; flex-direction:column; align-items:center; justify-content:center;">
-    <div style="position:absolute;inset:0;background:rgba(0,0,0,0.45);"></div>
-    <h2 style="position:relative;z-index:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,0.7);">Una sola en el mundo.<br/>Tejida a mano.<br/><em>Esperando encontrarte.</em></h2>
-    <a href="#cardigans" class="hero-cta" style="position:relative;z-index:1;">Ver colección ↓</a>
-  </section>
-
+  <main>
   <!-- CARDIGANS -->
   <div class="section-title" id="cardigans">
     <h2>Cardigans</h2>
@@ -659,37 +737,6 @@
 
   </div>
 
-  <!-- YA TIENEN DUEÑA -->
-  <div class="section-title">
-    <h2>Ya tienen dueña</h2>
-    <div class="deco-row">
-      <span></span>
-      <div class="deco-diamond" style="width:6px;height:6px;background:var(--gold);transform:rotate(45deg)"></div>
-      <span></span>
-    </div>
-  </div>
-  <p class="sold-caption">Piezas que ya encontraron su hogar — quedan acá como inspiración y como parte de la historia de Viruland.</p>
-
-  <div class="sold-wrap">
-    <button class="sold-arrow sold-arrow-prev" onclick="soldScroll(-1)" aria-label="Anterior">‹</button>
-    <div class="sold-viewport">
-      <div class="sold-strip" id="sold-strip">
-        <img src="fotos/IMG-20250607-WA0003.jpeg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/IMG-20250630-WA0000.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/IMG-20250704-WA0026.jpeg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/cardigan-amor-1.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/cardigan-amor-2.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20260117_193053.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20250621_163838.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20250621_163844.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20250616_145727.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20230710_141537.jpg" alt="Viruland — pieza vendida"/>
-        <img src="fotos/20220605_212627.jpg" alt="Viruland — pieza vendida"/>
-      </div>
-    </div>
-    <button class="sold-arrow sold-arrow-next" onclick="soldScroll(1)" aria-label="Siguiente">›</button>
-  </div>
-
   <!-- ABOUT -->
   <section class="about" id="nosotras">
     <div class="about-inner">
@@ -722,6 +769,8 @@
     </div>
     <p class="web-offer">¿Te gustó esta página y querés una para tu emprendimiento? <a href="https://wa.me/5491172391267?text=Hola!%20Vi%20la%20web%20de%20Viruland%20y%20me%20gustar%C3%ADa%20tener%20una%20similar%20para%20mi%20emprendimiento%20%E2%9C%A8" target="_blank">Escribime</a> ♡</p>
   </section>
+
+  </main>
 
   <!-- FOOTER -->
   <footer>
@@ -777,15 +826,13 @@
     });
 
 
-    let soldIdx = 0;
-    function soldScroll(dir) {
-      const strip = document.getElementById('sold-strip');
-      if (!strip) return;
-      const imgs = strip.querySelectorAll('img');
-      const visible = window.innerWidth <= 600 ? 2 : 4;
-      soldIdx = Math.max(0, Math.min(soldIdx + dir, imgs.length - visible));
-      const vp = document.querySelector('.sold-viewport');
-      strip.style.transform = `translateX(${-soldIdx * (vp.offsetWidth / visible)}px)`;
+    function soldScroll(direction) {
+      const viewport = document.querySelector('.sold-viewport');
+      const firstPhoto = viewport.querySelector('img');
+      const secondPhoto = firstPhoto.nextElementSibling;
+      const distance = secondPhoto.getBoundingClientRect().left - firstPhoto.getBoundingClientRect().left;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      viewport.scrollBy({ left: direction * distance, behavior: reduceMotion ? 'instant' : 'smooth' });
     }
   </script>
 </body>
